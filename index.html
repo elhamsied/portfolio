@@ -3,93 +3,296 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Elham Portfolio</title>
-
-  <!-- ICONS -->
+  <title>Elham Seid — Portfolio</title>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-
-  <!-- CSS -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-  <!-- SOCIAL BAR -->
-  <div class="social-bar">
-    <a href="https://github.com/elhamsied" target="_blank" class="icon"><i class="fa-brands fa-github"></i></a>
-    <a href="mailto:elpc5821@gmail.com" class="icon"><i class="fa-solid fa-envelope"></i></a>
-    <a href="https://www.linkedin.com/in/elham-seid-a2962534a" target="_blank" class="icon"><i class="fa-brands fa-linkedin"></i></a>
-    <a href="https://leetcode.com/u/Elham_sied/" target="_blank" class="icon"><i class="fa-solid fa-code"></i></a>
-    <a href="https://codeforces.com/profile/Elham_sied" target="_blank" class="icon"><i class="fa-solid fa-terminal"></i></a>
-  </div>
+  <!-- BUBBLE ANIMATION -->
+  <canvas id="bubbles-canvas"></canvas>
 
-  <!-- PROFILE CARD -->
-  <div class="card">
+  <!-- NAVBAR -->
+  <nav class="navbar" id="navbar">
+    <a href="#home" class="nav-logo">E<span>lham</span></a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="active">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="menu-toggle" id="menuToggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
 
-    <img src="images/photo_2025-12-14_14-26-08.jpg" alt="Profile" class="profile-img">
-
-    <h1>Elham Seid</h1>
-    <h3>Software Engineering Student</h3>
-
-    <p class="bio">
-      I’m a Software Engineering student passionate about building clean and efficient software.
-      I enjoy developing web applications and solving real-world problems.
-    </p>
-
-    <!-- CONTACT FORM -->
-    <h2>Contact Me</h2>
-
-    <form id="contactForm">
-      <input type="text" placeholder="Your Name" required>
-      <input type="email" placeholder="Your Email" required>
-      <textarea placeholder="Your Message" required></textarea>
-      <button type="submit">Send Message</button>
-    </form>
-
-    <!-- ICONS -->
-    <div class="icons">
-      <a href="mailto:elpc5821@gmail.com"><i class="fa-solid fa-envelope"></i></a>
-      <a href="https://github.com/elhamsied" target="_blank"><i class="fa-brands fa-github"></i></a>
-      <a href="https://www.linkedin.com/in/elham-seid-a2962534a" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="geo-lines">
+      <div class="line line-h1"></div>
+      <div class="line line-h2"></div>
+      <div class="line line-v1"></div>
+      <div class="line line-v2"></div>
+      <div class="circle-deco c1"></div>
+      <div class="circle-deco c2"></div>
+      <div class="dot-grid"></div>
     </div>
 
-  </div>
-
-  <!-- PROJECTS -->
-  <section class="projects-section">
-    <h2>My Projects</h2>
-
-    <div class="projects-container">
-
-      <div class="project-card">
-        <h3>Hospital Management System</h3>
-        <p>Manages patients, doctors, and appointments efficiently.</p>
-        <a href="https://github.com/elhamsied/Hospital-Management-System" target="_blank">View Project</a>
+    <div class="hero-inner">
+      <div class="hero-text">
+        <p class="hero-greeting">Hello, I'm</p>
+        <h1 class="hero-name">Elham <span class="highlight">Seid</span></h1>
+        <p class="hero-title">Software Engineering Student</p>
+        <p class="hero-bio">
+          I'm passionate about building clean and efficient software.
+          I enjoy developing web applications and solving real-world problems through code.
+        </p>
+        <div class="hero-buttons">
+          <a href="#contact" class="btn-primary">
+            <i class="fa-solid fa-paper-plane"></i> Contact Me
+          </a>
+          <a href="#projects" class="btn-outline">
+            <i class="fa-solid fa-folder-open"></i> View Projects
+          </a>
+        </div>
       </div>
 
-      <div class="project-card">
-        <h3>Event Booking System</h3>
-        <p>Web application for booking and managing events.</p>
-        <a href="https://github.com/elhamsied/Event-Booking-System" target="_blank">View Project</a>
+      <div class="hero-photo">
+        <div class="floating-shape s1"></div>
+        <div class="floating-shape s2"></div>
+        <div class="floating-shape s3"></div>
+        <div class="photo-frame">
+          <img src="images/photo_2025-12-14_14-26-08.jpg" alt="Elham Seid">
+        </div>
+        <div class="photo-badge">
+          <div class="status-dot"></div>
+          Available for opportunities
+        </div>
       </div>
-
-      <div class="project-card">
-        <h3>Login & Registration App</h3>
-        <p>Secure authentication system for users.</p>
-        <a href="https://github.com/elhamsied/login-registration-app" target="_blank">View Project</a>
-      </div>
-
-      <div class="project-card">
-        <h3>A2SV DSA Practice</h3>
-        <p>Collection of solved data structures and algorithms problems.</p>
-        <a href="https://github.com/elhamsied/A2SV_Solved_Questions" target="_blank">View Project</a>
-      </div>
-
     </div>
   </section>
 
-  <!-- JS -->
-  <script src="script.js"></script>
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="section-header reveal">
+      <p class="label">Get to Know Me</p>
+      <h2>About Me</h2>
+      <div class="divider"></div>
+    </div>
 
+    <div class="about-grid">
+      <div class="about-image reveal">
+        <img src="images/photo_2025-12-14_14-26-08.jpg" alt="Elham Seid">
+      </div>
+      <div class="about-text reveal">
+        <h3>A dedicated Software Engineering student</h3>
+        <p>
+          I'm currently pursuing my degree in Software Engineering, with a strong focus on
+          full-stack web development and problem-solving. I actively practice on platforms like
+          LeetCode and Codeforces to sharpen my algorithmic thinking.
+        </p>
+        <p>
+          I believe in writing clean, maintainable code and building software that makes
+          a real difference. When I'm not coding, I enjoy learning new technologies and
+          collaborating on open-source projects.
+        </p>
+        <div class="about-stats">
+          <div class="stat-item">
+            <span class="number">4+</span>
+            <span class="label">Projects</span>
+          </div>
+          <div class="stat-item">
+            <span class="number">100+</span>
+            <span class="label">Problems Solved</span>
+          </div>
+          <div class="stat-item">
+            <span class="number">2+</span>
+            <span class="label">Platforms</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section class="skills" id="skills">
+    <div class="section-header reveal">
+      <p class="label">What I Do</p>
+      <h2>Skills & Expertise</h2>
+      <div class="divider"></div>
+    </div>
+
+    <div class="skills-grid">
+      <div class="skill-card reveal">
+        <div class="skill-icon"><i class="fa-solid fa-code"></i></div>
+        <h3>Web Development</h3>
+        <p>Building responsive and interactive web applications with modern technologies.</p>
+        <div class="skill-tags">
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
+          <span>React</span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-icon"><i class="fa-solid fa-server"></i></div>
+        <h3>Backend & Databases</h3>
+        <p>Designing server-side logic and managing databases for robust applications.</p>
+        <div class="skill-tags">
+          <span>Java</span>
+          <span>Python</span>
+          <span>SQL</span>
+          <span>REST API</span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-icon"><i class="fa-solid fa-brain"></i></div>
+        <h3>Problem Solving</h3>
+        <p>Solving complex algorithmic challenges and optimizing solutions for efficiency.</p>
+        <div class="skill-tags">
+          <span>DSA</span>
+          <span>LeetCode</span>
+          <span>Codeforces</span>
+          <span>C++</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects" id="projects">
+    <div class="section-header reveal">
+      <p class="label">My Work</p>
+      <h2>Projects</h2>
+      <div class="divider"></div>
+    </div>
+
+    <div class="projects-grid">
+      <div class="project-card reveal">
+        <div class="project-icon"><i class="fa-solid fa-hospital"></i></div>
+        <h3>Hospital Management System</h3>
+        <p>Manages patients, doctors, and appointments efficiently with a clean interface.</p>
+        <a href="https://github.com/elhamsied/Hospital-Management-System" target="_blank" class="project-link">
+          View Project <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-icon"><i class="fa-solid fa-calendar-check"></i></div>
+        <h3>Event Booking System</h3>
+        <p>Web application for booking and managing events with user-friendly workflows.</p>
+        <a href="https://github.com/elhamsied/Event-Booking-System" target="_blank" class="project-link">
+          View Project <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-icon"><i class="fa-solid fa-lock"></i></div>
+        <h3>Login & Registration App</h3>
+        <p>Secure authentication system with proper validation and session management.</p>
+        <a href="https://github.com/elhamsied/login-registration-app" target="_blank" class="project-link">
+          View Project <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-icon"><i class="fa-solid fa-list-check"></i></div>
+        <h3>A2SV DSA Practice</h3>
+        <p>Collection of solved data structures and algorithms problems from various platforms.</p>
+        <a href="https://github.com/elhamsied/A2SV_Solved_Questions" target="_blank" class="project-link">
+          View Project <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="section-header reveal">
+      <p class="label">Let's Connect</p>
+      <h2>Contact Me</h2>
+      <div class="divider"></div>
+    </div>
+
+    <div class="contact-wrapper">
+      <div class="contact-info reveal">
+        <div>
+          <h3>Get in Touch</h3>
+          <p>Feel free to reach out if you have a project in mind, a question, or just want to connect!</p>
+        </div>
+
+        <div class="contact-detail">
+          <div class="cd-icon"><i class="fa-solid fa-envelope"></i></div>
+          <div class="cd-text">
+            <span>Email</span>
+            <a href="mailto:elpc5821@gmail.com">elpc5821@gmail.com</a>
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <div class="cd-icon"><i class="fa-brands fa-github"></i></div>
+          <div class="cd-text">
+            <span>GitHub</span>
+            <a href="https://github.com/elhamsied" target="_blank">github.com/elhamsied</a>
+          </div>
+        </div>
+
+        <div class="contact-detail">
+          <div class="cd-icon"><i class="fa-brands fa-linkedin"></i></div>
+          <div class="cd-text">
+            <span>LinkedIn</span>
+            <a href="https://www.linkedin.com/in/elham-seid-a2962534a" target="_blank">Elham Seid</a>
+          </div>
+        </div>
+
+        <div class="contact-socials">
+          <a href="https://leetcode.com/u/Elham_sied/" target="_blank" title="LeetCode"><i class="fa-solid fa-code"></i></a>
+          <a href="https://codeforces.com/profile/Elham_sied" target="_blank" title="Codeforces"><i class="fa-solid fa-terminal"></i></a>
+          <a href="https://github.com/elhamsied" target="_blank" title="GitHub"><i class="fa-brands fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/elham-seid-a2962534a" target="_blank" title="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <div class="contact-form-card reveal">
+        <form id="contactForm">
+          <div class="form-group">
+            <label>Your Name</label>
+            <input type="text" placeholder="fatuma yasin" required>
+          </div>
+          <div class="form-group">
+            <label>Your Email</label>
+            <input type="email" placeholder="fatuma@example.com" required>
+          </div>
+          <div class="form-group">
+            <label>Message</label>
+            <textarea placeholder="Tell me about your project or just say hi..." required></textarea>
+          </div>
+          <button type="submit" class="form-submit">
+            <i class="fa-solid fa-paper-plane"></i> Send Message
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <p>&copy; 2025 Elham Seid. Built with <i class="fa-solid fa-heart" style="color: var(--accent);"></i> and code.</p>
+  </footer>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast">
+    <div class="toast-icon"><i class="fa-solid fa-check"></i></div>
+    <span class="toast-text">Message sent successfully!</span>
+  </div>
+
+  <script src="script.js"></script>
 </body>
 </html>
